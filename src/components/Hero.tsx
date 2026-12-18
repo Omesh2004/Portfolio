@@ -128,7 +128,7 @@ const Hero = () => {
     { type: 'command', content: '$ whoami' },
     { type: 'output', content: 'omesh@iitpatna' },
     { type: 'command', content: '$ echo $USER' },
-    { type: 'output', content: 'Chemical Engineering Student @ IIT Patna' },
+    { type: 'output', content: 'B.Tech Student @ IIT Patna' },
     { type: 'command', content: '$ cat skills.txt' },
     { type: 'pre', content: skillsTable },
     { type: 'command', content: '$ cat about.txt' },

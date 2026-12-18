@@ -82,7 +82,7 @@ const About = () => {
               {/* Text Content */}
               <motion.div variants={staggerItem}>
                 <p className="text-foreground leading-relaxed text-lg">
-                  I'm a passionate Chemical Engineering student at IIT Patna, focused on building innovative tech solutions. 
+                  I'm a passionate B.Tech student at IIT Patna, focused on building innovative tech solutions. 
                   My journey in technology has been driven by a deep curiosity for how things work and a desire to create 
                   meaningful impact through code.
                 </p>
@@ -95,7 +95,7 @@ const About = () => {
                   </div>
                   <div>
                     <h3 className="text-foreground/90 font-bold text-lg">Education</h3>
-                    <p className="text-foreground/60">B.Tech in Chemical Engineering</p>
+                    <p className="text-foreground/60">B.Tech Student</p>
                     <p className="text-accent-gold-light/60 text-sm mt-1 font-medium">Indian Institute of Technology Patna | 2023-2027</p>
                   </div>
                 </motion.div>

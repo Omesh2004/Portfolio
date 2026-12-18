@@ -50,8 +50,7 @@ const SideNav = () => {
   };
 
   const handleResumeClick = () => {
-    // Replace with your actual resume URL
-    window.open('https://drive.google.com/file/d/1AwIPMD5IBAdzAIOg1ISSg7e2G0k73FIf/view?usp=sharing', '_blank');
+    window.open('/resume.pdf', '_blank');
   };
 
   return (
